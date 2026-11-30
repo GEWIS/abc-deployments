@@ -18,7 +18,7 @@ spec:
         - name: docker-registry-pull
       containers:
         - name: pdf
-          image: abc.docker-registry.gewis.nl/eou/pdf-generator:1.5.1
+          image: ghcr.io/gewis/pdf-generator:1.5.2
           imagePullPolicy: Always
           command: ["node", "/usr/src/app/build/index.js"]
           ports:

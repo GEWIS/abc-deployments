@@ -18,7 +18,7 @@ spec:
         - name: docker-registry-pull
       containers:
         - name: pdf-compiler
-          image: abc.docker-registry.gewis.nl/eou/pdf-compiler:latest
+          image: ghcr.io/gewis/pdf-compiler:latest
           imagePullPolicy: Always
           ports:
             - containerPort: 80

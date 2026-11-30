@@ -21,5 +21,5 @@ images:
     newTag: develop
   - name: ghcr.io/gewis/sudosos/docs
     newTag: develop
-  - name: abc.docker-registry.gewis.nl/eou/pdf-generator
-    newTag: "1.5.1"
+  - name: ghcr.io/gewis/pdf-generator
+    newTag: "1.5.2"

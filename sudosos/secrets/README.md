@@ -93,10 +93,10 @@ Name: `docker-registry-pull` in each sudosos namespace.
    ```
 
 3. The base manifests already reference it via
-   `imagePullSecrets: docker-registry-pull` in every pod template that pulls
-   from `abc.docker-registry.gewis.nl` (backend, backend-cron, docs, frontend,
-   frontend-beta, pos, pos-develop, pdf, pdf-compiler); the sealed secret is
-   committed in `overlays/<env>/sealed-docker-registry-pull.yaml`.
+   `imagePullSecrets: docker-registry-pull` in every pod template (backend,
+   backend-cron, docs, frontend, frontend-beta, pos, pos-develop, pdf,
+   pdf-compiler); the sealed secret is committed in
+   `overlays/<env>/sealed-docker-registry-pull.yaml`.
 
 ## Rotating secrets
 
