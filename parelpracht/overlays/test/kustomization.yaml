@@ -19,10 +19,6 @@ patches:
     name: parelpracht
 
 images:
-- digest: sha256:a1f97f3d5545373bab37669e188f52a8bbd04c5690e97f9e49ea1aa9d866598b
-  name: abc.docker-registry.gewis.nl/crm/parelpracht/client
-- digest: sha256:2e28592a561ebed5ff445d3f617ba637b80bb66a3e0cdfb065e642e1ed4bba70
-  name: abc.docker-registry.gewis.nl/crm/parelpracht/server
 - digest: sha256:f32bc7888477f65a34d263858a0cde3d1c5664c9555b78db9af301b3582b2bd5
   name: ghcr.io/gewis/parelpracht/client
 - digest: sha256:76de2bb8cf80e322510342492dd9e8ebba98b30dc2a4af86a436998d99dc8b00
