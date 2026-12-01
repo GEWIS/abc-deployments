@@ -27,6 +27,6 @@ patches:
 
 images:
 - name: ghcr.io/gewis/parelpracht/client
-  newTag: 1.5.0
+  newTag: 1.5.1
 - name: ghcr.io/gewis/parelpracht/server
-  newTag: 1.5.0
+  newTag: 1.5.1
