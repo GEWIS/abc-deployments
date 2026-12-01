@@ -231,7 +231,7 @@ spec:
     spec:
       containers:
         - name: info
-          image: ghcr.io/gewis/aurora/info:1.0.1
+          image: registry.net.gewis.nl/aurora/info:1.0.4
           imagePullPolicy: IfNotPresent
           env:
             - name: CORE_URL
