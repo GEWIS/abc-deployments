@@ -26,10 +26,6 @@ patches:
     name: media
 
 images:
-- name: abc.docker-registry.gewis.nl/crm/parelpracht/client
-  newTag: 1.5.0
-- name: abc.docker-registry.gewis.nl/crm/parelpracht/server
-  newTag: 1.5.0
 - name: ghcr.io/gewis/parelpracht/client
   newTag: 1.5.0
 - name: ghcr.io/gewis/parelpracht/server
