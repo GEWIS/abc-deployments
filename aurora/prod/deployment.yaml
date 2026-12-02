@@ -180,7 +180,7 @@ spec:
             - name: TZ
               value: Europe/Amsterdam
             - name: NETBIRD_STATUS_ENABLED
-              value: 'true'
+              value: 'false'
           envFrom:
             - secretRef:
                 name: aurora-secrets
@@ -197,10 +197,6 @@ spec:
               name: audio
             - mountPath: /app/private
               name: private
-            - mountPath: /var/run/netbird.sock
-              name: netbird_socket
-            - mountPath: /usr/bin/netbird
-              name: netbird
       dnsConfig:
         options:
           - name: ndots
