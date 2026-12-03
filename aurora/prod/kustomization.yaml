@@ -10,8 +10,8 @@ resources:
 - info-secrets.yaml
 images:
 - name: registry.net.gewis.nl/aurora/backoffice
-  newTag: 2.19.1
+  newTag: 2.19.2
 - name: registry.net.gewis.nl/aurora/client
-  newTag: 2.19.1
+  newTag: 2.19.2
 - name: registry.net.gewis.nl/aurora/core
-  newTag: 2.19.1
+  newTag: 2.19.2
