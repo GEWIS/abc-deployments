@@ -19,7 +19,7 @@ patches:
     name: parelpracht
 
 images:
-- digest: sha256:658ea1a30fac6ea2c2db21a3ce4dabaa86f8ce6a7b285ac7b9da6f8cdfbfbffb
+- digest: sha256:5ab93734a5c5979e199d97014904ec3d5380e57adf54e99d395b40d8cadd295c
   name: ghcr.io/gewis/parelpracht/client
-- digest: sha256:0a236be35fe8f06d1fbf3459e684e1ee02672cf35cd8fe0752cfc627b008053c
+- digest: sha256:549602622a39e248e7fc64f2cc0a067c388da0466e9a7753c42c2d017998fb23
   name: ghcr.io/gewis/parelpracht/server
