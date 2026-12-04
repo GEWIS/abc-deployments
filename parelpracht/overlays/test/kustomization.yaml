@@ -23,3 +23,7 @@ images:
   name: ghcr.io/gewis/parelpracht/client
 - digest: sha256:549602622a39e248e7fc64f2cc0a067c388da0466e9a7753c42c2d017998fb23
   name: ghcr.io/gewis/parelpracht/server
+- digest: sha256:76444fa8694ad2955496fd3383e2ed34eea090246115276603e2be04d6514427
+  name: registry.net.gewis.nl/parelpracht/client
+- digest: sha256:623787baaec14c708aa8d38591f1d8c32b98767945ef623d431766f6fd6dd7e4
+  name: registry.net.gewis.nl/parelpracht/server
