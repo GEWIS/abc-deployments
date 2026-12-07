@@ -30,3 +30,7 @@ images:
   newTag: 1.5.1
 - name: ghcr.io/gewis/parelpracht/server
   newTag: 1.5.1
+- name: registry.net.gewis.nl/parelpracht/client
+  newTag: 1.5.2
+- name: registry.net.gewis.nl/parelpracht/server
+  newTag: 1.5.2
