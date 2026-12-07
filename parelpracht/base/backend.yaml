@@ -21,7 +21,7 @@ spec:
         - name: docker-registry-pull
       containers:
         - name: backend
-          image: ghcr.io/gewis/parelpracht/server:1.5.0
+          image: registry.net.gewis.nl/parelpracht/server:1.5.0
           ports:
             - containerPort: 80
               protocol: TCP
