@@ -18,7 +18,7 @@ spec:
         - name: docker-registry-pull
       containers:
         - name: frontend
-          image: ghcr.io/gewis/sudosos/dashboard:latest
+          image: registry.net.gewis.nl/sudosos/dashboard:latest
           imagePullPolicy: Always
           ports:
             - containerPort: 80

@@ -7,4 +7,4 @@ spec:
     spec:
       containers:
         - name: pos
-          image: ghcr.io/gewis/sudosos/point-of-sale:2.3.0
+          image: registry.net.gewis.nl/sudosos/point-of-sale:2.4.0

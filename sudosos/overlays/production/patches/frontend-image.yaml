@@ -7,4 +7,4 @@ spec:
     spec:
       containers:
         - name: frontend
-          image: ghcr.io/gewis/sudosos/dashboard:2.3.0
+          image: registry.net.gewis.nl/sudosos/dashboard:2.4.0

@@ -18,7 +18,7 @@ spec:
         - name: docker-registry-pull
       containers:
         - name: frontend-beta
-          image: ghcr.io/gewis/sudosos/dashboard:develop
+          image: registry.net.gewis.nl/sudosos/dashboard:develop
           imagePullPolicy: Always
           ports:
             - containerPort: 80

@@ -18,7 +18,7 @@ spec:
         - name: docker-registry-pull
       containers:
         - name: docs
-          image: ghcr.io/gewis/sudosos/docs:develop
+          image: registry.net.gewis.nl/sudosos/docs:develop
           imagePullPolicy: Always
           ports:
             - containerPort: 80

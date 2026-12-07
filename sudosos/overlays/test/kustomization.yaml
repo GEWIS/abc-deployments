@@ -13,13 +13,13 @@ patches:
 
 # Test uses develop tags for everything
 images:
-  - name: ghcr.io/gewis/sudosos/backend
+  - name: registry.net.gewis.nl/sudosos/backend
     newTag: develop
-  - name: ghcr.io/gewis/sudosos/dashboard
+  - name: registry.net.gewis.nl/sudosos/dashboard
     newTag: develop
-  - name: ghcr.io/gewis/sudosos/point-of-sale
+  - name: registry.net.gewis.nl/sudosos/point-of-sale
     newTag: develop
-  - name: ghcr.io/gewis/sudosos/docs
+  - name: registry.net.gewis.nl/sudosos/docs
     newTag: develop
   - name: ghcr.io/gewis/pdf-generator
     newTag: "1.5.2"

@@ -15,9 +15,9 @@ patches:
 
 # Image tags for shared images — applies to all deployments using them
 images:
-  - name: ghcr.io/gewis/sudosos/backend
-    newTag: "2.3.0"
-  - name: ghcr.io/gewis/sudosos/docs
+  - name: registry.net.gewis.nl/sudosos/backend
+    newTag: "2.4.0"
+  - name: registry.net.gewis.nl/sudosos/docs
     newTag: develop
   - name: ghcr.io/gewis/pdf-generator
     newTag: "1.5.2"
