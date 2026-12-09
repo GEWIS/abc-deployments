@@ -2,23 +2,26 @@ apiVersion: kustomize.config.k8s.io/v1beta1
 kind: Kustomization
 
 resources:
-  - ../../base
-  - sealed-backend-env.yaml
-  - sealed-backend-jwt.yaml
-  - sealed-docker-registry-pull.yaml
-  - traefik/ingressroute.yaml
+- ../../base
+- sealed-backend-env.yaml
+- sealed-backend-jwt.yaml
+- sealed-docker-registry-pull.yaml
+- traefik/ingressroute.yaml
 
 patches:
-  - path: patches/backend-config.yaml
-  - path: patches/frontend-image.yaml
-  - path: patches/pos-image.yaml
+- path: patches/backend-config.yaml
+- path: patches/frontend-image.yaml
+- path: patches/pos-image.yaml
 
 # Image tags for shared images — applies to all deployments using them
 images:
-  - name: registry.net.gewis.nl/sudosos/backend
-    newTag: "2.4.0"
-  - name: registry.net.gewis.nl/sudosos/docs
-    newTag: develop
-  - name: ghcr.io/gewis/pdf-generator
-    newTag: "1.5.2"
-
+- name: ghcr.io/gewis/pdf-generator
+  newTag: 1.5.2
+- name: registry.net.gewis.nl/sudosos/backend
+  newTag: 2.4.1
+- name: registry.net.gewis.nl/sudosos/dashboard
+  newTag: 2.4.1
+- name: registry.net.gewis.nl/sudosos/docs
+  newTag: develop
+- name: registry.net.gewis.nl/sudosos/point-of-sale
+  newTag: 2.4.1
