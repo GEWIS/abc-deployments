@@ -19,7 +19,7 @@ patches:
     name: parelpracht
 
 images:
-- digest: sha256:e35ff81fc3498ccde6f5f1c5bbb8799a357c3c91088dd3c5ac1971d2235d2b95
+- digest: sha256:9a3d57d45dc92a6ecca8e3c10ea429a1b38adf08d4626673e76d23ee9ef4b897
   name: registry.net.gewis.nl/parelpracht/client
-- digest: sha256:1f509f80b4ca32b73a876e89c89fd8ff3286efa3db0640aea8cf8ae13e7476a9
+- digest: sha256:1aad0151650b0b22b7938043d1025c03845e81be2e5cb3f77e00d64e0a502398
   name: registry.net.gewis.nl/parelpracht/server
