@@ -18,10 +18,10 @@ images:
 - name: ghcr.io/gewis/pdf-generator
   newTag: 1.5.2
 - name: registry.net.gewis.nl/sudosos/backend
-  newTag: 2.4.1
+  newTag: 2.5.0
 - name: registry.net.gewis.nl/sudosos/dashboard
-  newTag: 2.4.1
+  newTag: 2.5.0
 - name: registry.net.gewis.nl/sudosos/docs
   newTag: develop
 - name: registry.net.gewis.nl/sudosos/point-of-sale
-  newTag: 2.4.1
+  newTag: 2.5.0
