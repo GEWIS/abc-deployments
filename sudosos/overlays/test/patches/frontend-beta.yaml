@@ -1,0 +1,14 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: frontend-beta
+spec:
+  template:
+    spec:
+      containers:
+        - name: frontend-beta
+          image: registry.net.gewis.nl/sudosos/wallet:trial-d39c4f392def86d20cd00e789a6738f8b5739a6e
+          readinessProbe:
+            httpGet:
+              path: /healthz
+              port: 80

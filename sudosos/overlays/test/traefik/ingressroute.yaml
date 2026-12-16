@@ -110,6 +110,16 @@ spec:
         - name: frontend
           port: 80
 
+    # Open beta tabs can finish loading their assets after opting out.
+    - match: "Host(`sudosos.test.gewis.nl`) && PathPrefix(`/wallet-trial-assets/`)"
+      kind: Rule
+      priority: 100
+      middlewares:
+        - name: compress
+      services:
+        - name: frontend-beta
+          port: 80
+
     # Frontend beta (beta cookie)
     - match: "Host(`sudosos.test.gewis.nl`) && PathPrefix(`/`) && HeaderRegexp(`Cookie`, `X-Beta-Enabled=true`)"
       kind: Rule
