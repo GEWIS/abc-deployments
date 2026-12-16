@@ -16,7 +16,7 @@ spec:
         - name: docker-registry-pull
       containers:
         - name: wallet
-          image: registry.net.gewis.nl/sudosos/wallet:trial-9763ddb5a64768d8c238069e9f8afb859a925cf2
+          image: registry.net.gewis.nl/sudosos/wallet:trial-04a05a02b1ad823fb53a4db1f1151ebb8b9d0d2b
           ports:
             - containerPort: 80
           readinessProbe:
