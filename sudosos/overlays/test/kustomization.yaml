@@ -7,9 +7,9 @@ resources:
 - sealed-backend-jwt.yaml
 - sealed-docker-registry-pull.yaml
 - traefik/ingressroute.yaml
-- wallet-trial
 
 patches:
+- path: patches/frontend-beta.yaml
 - path: patches/backend-config.yaml
 
 # Test uses develop tags for everything
