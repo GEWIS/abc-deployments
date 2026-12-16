@@ -7,7 +7,7 @@ spec:
     spec:
       containers:
         - name: frontend-beta
-          image: registry.net.gewis.nl/sudosos/wallet:trial-d39c4f392def86d20cd00e789a6738f8b5739a6e
+          image: registry.net.gewis.nl/sudosos/wallet:trial-0a704ef199c61b2eaddbfedf5328f83e44de6f8b
           readinessProbe:
             httpGet:
               path: /healthz
