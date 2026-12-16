@@ -1,0 +1,25 @@
+:8080 {
+	header Cache-Control "no-store"
+
+	@join {
+		path /wallet-trial/join
+		method POST
+		header Origin https://sudosos.test.gewis.nl
+	}
+	handle @join {
+		header Set-Cookie "__Host-SudoSOS-Wallet-Trial=1; Path=/; Secure; HttpOnly; SameSite=Lax; Max-Age=2592000"
+		redir * / 303
+	}
+	handle /wallet-trial/leave {
+		header Set-Cookie "__Host-SudoSOS-Wallet-Trial=; Path=/; Secure; HttpOnly; SameSite=Lax; Max-Age=0"
+		redir * / 303
+	}
+	handle /wallet-trial {
+		root * /etc/caddy
+		rewrite * /index.html
+		file_server
+	}
+	handle {
+		respond 404
+	}
+}

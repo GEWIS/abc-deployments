@@ -7,6 +7,7 @@ resources:
 - sealed-backend-jwt.yaml
 - sealed-docker-registry-pull.yaml
 - traefik/ingressroute.yaml
+- wallet-trial
 
 patches:
 - path: patches/backend-config.yaml

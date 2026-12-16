@@ -1,0 +1,43 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: wallet-trial
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: wallet-trial
+  template:
+    metadata:
+      labels:
+        app: wallet-trial
+    spec:
+      imagePullSecrets:
+        - name: docker-registry-pull
+      containers:
+        - name: wallet
+          image: registry.net.gewis.nl/sudosos/wallet:trial-9763ddb5a64768d8c238069e9f8afb859a925cf2
+          ports:
+            - containerPort: 80
+          readinessProbe:
+            httpGet:
+              path: /healthz
+              port: 80
+          resources:
+            requests:
+              cpu: 25m
+              memory: 32Mi
+            limits:
+              cpu: 100m
+              memory: 64Mi
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: wallet-trial
+spec:
+  selector:
+    app: wallet-trial
+  ports:
+    - port: 80
+      targetPort: 80
