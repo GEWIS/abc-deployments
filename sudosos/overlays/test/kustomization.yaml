@@ -12,7 +12,6 @@ patches:
 - path: patches/frontend-beta.yaml
 - path: patches/backend-config.yaml
 
-# Test uses develop tags for everything
 images:
 - name: ghcr.io/gewis/pdf-generator
   newTag: 1.5.2
@@ -24,3 +23,5 @@ images:
   newTag: develop
 - digest: sha256:31c705d2267b319c374fd57a5cab3a17effb5c84fb8d60cf467cbb85f05e94de
   name: registry.net.gewis.nl/sudosos/point-of-sale
+- digest: sha256:de103b667760417f704f7c5a96616c402263677f88baa1250919567f38eb1b6e
+  name: registry.net.gewis.nl/sudosos/wallet
