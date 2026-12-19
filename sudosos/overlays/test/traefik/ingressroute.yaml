@@ -88,8 +88,8 @@ spec:
         - name: static
           port: 80
 
-    # Enable beta — set cookie and redirect to /
-    - match: "Host(`sudosos.test.gewis.nl`) && Path(`/enable-beta`)"
+    # Enable beta - set cookie and redirect to /
+    - match: "Host(`sudosos.test.gewis.nl`) && (Path(`/enable-beta`) || Path(`/enable-beta/`))"
       kind: Rule
       priority: 100
       middlewares:
@@ -99,8 +99,8 @@ spec:
         - name: frontend
           port: 80
 
-    # Disable beta — clear cookie and redirect to /
-    - match: "Host(`sudosos.test.gewis.nl`) && Path(`/disable-beta`)"
+    # Disable beta - clear cookie and redirect to /
+    - match: "Host(`sudosos.test.gewis.nl`) && (Path(`/disable-beta`) || Path(`/disable-beta/`))"
       kind: Rule
       priority: 100
       middlewares:
@@ -108,6 +108,16 @@ spec:
         - name: redirect-to-root
       services:
         - name: frontend
+          port: 80
+
+    # Backoffice (v2 only)
+    - match: "Host(`sudosos.test.gewis.nl`) && (Path(`/backoffice`) || PathPrefix(`/backoffice/`))"
+      kind: Rule
+      priority: 100
+      middlewares:
+        - name: compress
+      services:
+        - name: frontend-beta
           port: 80
 
     # Open beta tabs can finish loading their assets after opting out.
