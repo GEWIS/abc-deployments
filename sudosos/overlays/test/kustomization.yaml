@@ -23,5 +23,5 @@ images:
   newTag: develop
 - digest: sha256:f0077a7b42ab79ff4405806109af55534a29e74da326988235708c76f8e07e22
   name: registry.net.gewis.nl/sudosos/point-of-sale
-- digest: sha256:8e976385835e119556bdd1bd1b007ef98d73ac15ea30d1a860cc88e1294ca373
+- digest: sha256:17323582d151b7e0791bb09c80c34659cc04a4799802b947f6bed858bcc02bbf
   name: registry.net.gewis.nl/sudosos/wallet
