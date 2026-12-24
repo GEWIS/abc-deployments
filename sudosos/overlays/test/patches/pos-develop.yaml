@@ -1,0 +1,14 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: pos-develop
+spec:
+  template:
+    spec:
+      containers:
+        - name: pos-develop
+          image: registry.net.gewis.nl/sudosos/pos
+          readinessProbe:
+            httpGet:
+              path: /healthz
+              port: 80
