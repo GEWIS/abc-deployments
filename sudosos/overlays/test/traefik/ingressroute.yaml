@@ -47,7 +47,7 @@ spec:
         - name: docs
           port: 80
 
-    # POS develop (explicit path)
+    # Classic POS (explicit path, also with the beta cookie)
     - match: "Host(`sudosos.test.gewis.nl`) && PathPrefix(`/pos-develop/`)"
       kind: Rule
       priority: 100
@@ -55,10 +55,20 @@ spec:
         - name: strip-pos-develop-prefix
         - name: compress
       services:
-        - name: pos-develop
+        - name: pos
           port: 80
 
-    # POS develop (beta cookie via /pos/)
+    # Redirect /pos → /pos/
+    - match: "Host(`sudosos.test.gewis.nl`) && Path(`/pos`)"
+      kind: Rule
+      priority: 100
+      middlewares:
+        - name: redirect-pos-trailing-slash
+      services:
+        - name: pos
+          port: 80
+
+    # New POS (beta cookie via /pos/)
     - match: "Host(`sudosos.test.gewis.nl`) && PathPrefix(`/pos/`) && HeaderRegexp(`Cookie`, `X-Beta-Enabled=true`)"
       kind: Rule
       priority: 90
@@ -69,7 +79,7 @@ spec:
         - name: pos-develop
           port: 80
 
-    # POS stable
+    # Classic POS
     - match: "Host(`sudosos.test.gewis.nl`) && PathPrefix(`/pos/`)"
       kind: Rule
       priority: 80
