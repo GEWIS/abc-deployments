@@ -17,11 +17,11 @@ images:
   newTag: 1.5.2
 - digest: sha256:c94a8bbe2194f2083fc09f4411958c5250d8021caa70a22448d500af0492d806
   name: registry.net.gewis.nl/sudosos/backend
-- digest: sha256:b9eca70409e852ed639ba0f573f726ed66b317ccb338e4984991d8f9c8b0d40e
+- digest: sha256:ab13f98d72ddf4a8fe8ca291600a5601d882edeac4996b43403637194763fa32
   name: registry.net.gewis.nl/sudosos/dashboard
 - name: registry.net.gewis.nl/sudosos/docs
   newTag: develop
-- digest: sha256:c25d603b87712e31e1464f0e235482aa8183ded310e6bd62b79aa50b8a03df1e
+- digest: sha256:23d4deebc0eb690ce04b6749a746c8d601930aae8fd68e0c6998c4191dbc6a0a
   name: registry.net.gewis.nl/sudosos/point-of-sale
 - digest: sha256:783ff2bfbcac8f4f0c028c3270a716d4f7751d3d8c1418cde745db57c15426d9
   name: registry.net.gewis.nl/sudosos/wallet
