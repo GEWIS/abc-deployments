@@ -16,7 +16,7 @@ patches:
 images:
 - name: ghcr.io/gewis/pdf-generator
   newTag: 1.5.2
-- digest: sha256:b87549b6eab6a1bfb3860fc60232dc95ed10de0f8301e5896c6f7abaadf542fd
+- digest: sha256:b4dde1b9c90d00bf57dcf5d211735d4e0a6d98b680175fc1ca3e50f960158f7c
   name: registry.net.gewis.nl/sudosos/backend
 - digest: sha256:22b31b3191af755df10ec2a5b5a161bd6a17ab789b97b32e006d5d48a5dfc473
   name: registry.net.gewis.nl/sudosos/dashboard
