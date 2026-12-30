@@ -19,7 +19,7 @@ images:
   newTag: 1.5.2
 - digest: sha256:0675381bd0284f5b5673596d8fe20ff5a078a1b408816b4ebcbf96c66f4d71c0
   name: registry.net.gewis.nl/sudosos/backend
-- digest: sha256:c3c71322260cd6ebb3595a6f534a8a3c61c3912fe13b62b695f2493b57e258af
+- digest: sha256:c86185b4837328cf87d75834c21c74c5fed5c80e13b0d7abb1e11249dfacb608
   name: registry.net.gewis.nl/sudosos/backoffice
 - digest: sha256:243538dd3068edde4d42d4025f3b58b904c05cff15b0c4d8b31a79bc690c4d9f
   name: registry.net.gewis.nl/sudosos/dashboard
@@ -27,7 +27,7 @@ images:
   newTag: develop
 - digest: sha256:9029ef325f05554c0358ae4e2ad41393913a819a9b9148dd2b689b685cb05924
   name: registry.net.gewis.nl/sudosos/point-of-sale
-- digest: sha256:0f543a975be9451ced5d9e02a6f5d866b78994e71df82c6baebb9950eb52431b
+- digest: sha256:b0e62a6c1f4602869ea60b82e284d24cd89afff8ae7b12c59d5a333c08b5a81c
   name: registry.net.gewis.nl/sudosos/pos
-- digest: sha256:9698a74bb16f388e2a9a7115db6f91d20b8c7416e81c3dc04a2dfaee46096abd
+- digest: sha256:356bd33d9454264a4a100d2b7b28d84e01d32aa7199c14c329b392ba0e4fee97
   name: registry.net.gewis.nl/sudosos/wallet
