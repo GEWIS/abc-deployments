@@ -13,6 +13,7 @@ sudosos/
 │   ├── backend/              # Express API
 │   ├── frontend/             # Dashboard (stable)
 │   ├── frontend-beta/        # Dashboard (develop)
+│   ├── backoffice/           # Backoffice (test only)
 │   ├── pos/                  # Point of Sale (stable)
 │   ├── pos-develop/          # Point of Sale (develop)
 │   ├── docs/                 # Documentation site

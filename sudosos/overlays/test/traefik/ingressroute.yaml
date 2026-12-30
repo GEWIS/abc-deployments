@@ -127,7 +127,7 @@ spec:
       middlewares:
         - name: compress
       services:
-        - name: frontend-beta
+        - name: backoffice
           port: 80
 
     # Open beta tabs can finish loading their assets after opting out.

@@ -3,6 +3,7 @@ kind: Kustomization
 
 resources:
 - ../../base
+- ../../base/backoffice
 - sealed-backend-env.yaml
 - sealed-backend-jwt.yaml
 - sealed-docker-registry-pull.yaml
